@@ -25,8 +25,9 @@ I'm early on the Linux and Python side. I learn fast from documentation, logs, p
 
 | Project | What it is |
 | --- | --- |
+| 🐧 [RHEL Ops Lab](https://github.com/waegns/rhel-ops-lab) | Three-node RHEL 10 lab: static networking, SSH, permissions, services, LVM storage, and blind break-and-recover drills |
 | 🛡️ [Waegns-labs](https://github.com/waegns/Waegns-labs) | Windows event log threat detection, security controls, and offensive security labs with commands and evidence |
-| 🏗️ [IRONFORGE Home Lab](https://github.com/waegns/Waegns-labs/blob/main/homelab/ironforge.md) | Lab architecture and build status: Proxmox, OPNsense firewall, VLANs, WireGuard |
+| 🏗️ [IRONFORGE Home Lab](https://github.com/waegns/Waegns-labs/blob/main/homelab/ironforge.md) | Lab architecture and build status: Proxmox, OPNsense firewall, VLANs, WireGuard, RHEL VMs |
 | 🔌 [Netgear Switch Recovery](https://github.com/waegns/Waegns-labs/blob/main/networking/netgear-m4100-switch-recovery.md) | Recovered a locked used switch over serial console, bootloader, and TFTP (guided) |
 | 📝 [Scribe](https://github.com/waegns/scribe) | Python + local LLM tool that turns raw terminal output into sanitized lab notes |
 | 💸 [Part Scout](https://github.com/waegns/Waegns-labs/blob/main/projects/part-scout.md) | Python deal tracker: local model flags real discounts against price history, sends email and text alerts |
