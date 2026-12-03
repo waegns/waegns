@@ -19,7 +19,7 @@ Combat veteran moving into IT infrastructure and cybersecurity after 10+ years o
 I'm early on the Linux and Python side. I learn fast from documentation, logs, people who've done it before, and AI tools I check against the docs, and I document as I go.
 
 - 🎯 **Targeting:** data center, Network Operations Center (NOC), and Security Operations Center (SOC) associate roles
-- 📜 **CompTIA** Security+ · Network+ · A+
+- 📜 **CompTIA** CySA+ (Cybersecurity Analyst) · Security+ · Network+ · A+
 
 ### Featured Work
 
