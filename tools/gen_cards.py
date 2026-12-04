@@ -12,13 +12,13 @@ from pathlib import Path
 OUT = Path(sys.argv[1])
 OUT.mkdir(parents=True, exist_ok=True)
 
-BG = "#0b1220"
-PANEL = "#101a30"
-TEXT = "#e8eefc"
-MUTED = "#a9b7d6"
-ACCENT = "#7aa7ff"
-ACCENT2 = "#7affc7"
-BORDER = "rgba(255,255,255,0.12)"
+BG = "#0b0c0e"
+PANEL = "#1a1d22"
+TEXT = "#eceff3"
+MUTED = "#9ba3ae"
+ACCENT = "#8cc8f5"
+ACCENT2 = "#c3ccd6"
+BORDER = "rgba(255,255,255,0.10)"
 SANS = "'Segoe UI', Roboto, Helvetica, Arial, sans-serif"
 MONO = "Consolas, Menlo, 'DejaVu Sans Mono', monospace"
 MONO_CHAR = 6.7  # approx width of one 11px mono character
@@ -28,20 +28,20 @@ def defs(uid):
     return f"""
   <defs>
     <radialGradient id="glowA{uid}" cx="15%" cy="0%" r="75%">
-      <stop offset="0" stop-color="{ACCENT}" stop-opacity="0.22"/>
+      <stop offset="0" stop-color="{ACCENT}" stop-opacity="0.10"/>
       <stop offset="1" stop-color="{ACCENT}" stop-opacity="0"/>
     </radialGradient>
     <radialGradient id="glowB{uid}" cx="85%" cy="10%" r="60%">
-      <stop offset="0" stop-color="{ACCENT2}" stop-opacity="0.12"/>
+      <stop offset="0" stop-color="{ACCENT2}" stop-opacity="0.04"/>
       <stop offset="1" stop-color="{ACCENT2}" stop-opacity="0"/>
     </radialGradient>
     <linearGradient id="badge{uid}" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="{ACCENT}" stop-opacity="0.95"/>
-      <stop offset="1" stop-color="{ACCENT2}" stop-opacity="0.75"/>
+      <stop offset="1" stop-color="#5b6470" stop-opacity="0.9"/>
     </linearGradient>
     <linearGradient id="speed{uid}" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0" stop-color="{ACCENT}" stop-opacity="0"/>
-      <stop offset="1" stop-color="{ACCENT2}" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="{ACCENT}" stop-opacity="0.45"/>
     </linearGradient>
   </defs>"""
 
@@ -104,7 +104,7 @@ body = f"""
   {text(32, 150, "IT Infrastructure · Data Center Operations · Network & Security Support", 18, MUTED)}
   {text(32, 178, "U.S. Army combat veteran · 10+ years state and federal procurement · Dallas–Fort Worth, TX", 15, MUTED)}
   {text(32, 224, "COMPTIA", 11, ACCENT2, 700, MONO, spacing=1.5)}
-  {pills(96, 208, ["CySA+", "Security+", "Network+", "A+"], TEXT, "rgba(122,255,199,0.35)")}
+  {pills(96, 208, ["CySA+", "Security+", "Network+", "A+"], TEXT, "rgba(140,200,245,0.40)")}
 """
 save("header.svg", card(W, 256, body, "H", speed_lines=True))
 
@@ -113,11 +113,11 @@ save("header.svg", card(W, 256, body, "H", speed_lines=True))
 def button(label, primary):
     w = int(len(label) * 8.6 + 36)
     fill = (f'<rect x="1" y="1" width="{w-2}" height="38" rx="12" fill="url(#btnG)" '
-            f'stroke="rgba(122,167,255,0.55)"/>' if primary else
+            f'stroke="rgba(140,200,245,0.55)"/>' if primary else
             f'<rect x="1" y="1" width="{w-2}" height="38" rx="12" fill="{BG}" stroke="{BORDER}"/>')
     return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="40" viewBox="0 0 {w} 40">
   <defs><linearGradient id="btnG" x1="0" y1="0" x2="1" y2="1">
-    <stop offset="0" stop-color="#1b2d55"/><stop offset="1" stop-color="#12303a"/>
+    <stop offset="0" stop-color="#1f2a36"/><stop offset="1" stop-color="#16191e"/>
   </linearGradient></defs>
   {fill}
   {text(w / 2, 25, label, 14, TEXT, 600, anchor="middle")}
@@ -176,7 +176,7 @@ projects = [
 for slug, label, title, desc, tags, wide in projects:
     w = W if wide else 512
     body = f"""
-  <rect x="24" y="24" width="8" height="8" rx="2" fill="{ACCENT2}"/>
+  <rect x="24" y="24" width="8" height="8" rx="2" fill="{ACCENT}"/>
   {text(40, 33, label, 11, ACCENT2, 700, MONO, spacing=1.2)}
   {text(w - 24, 33, "VIEW →", 11, ACCENT, 700, MONO, anchor="end", spacing=1)}
   {text(24, 68, title, 21, TEXT, 700)}
@@ -189,9 +189,9 @@ for slug, label, title, desc, tags, wide in projects:
 body = f"""
   {text(24, 40, "Toolbox", 18, TEXT, 700)}
   {text(24, 74, "BUILT AND RUNNING", 11, ACCENT2, 700, MONO, spacing=1.5)}
-  {pills(24, 84, ["Proxmox", "OPNsense", "WireGuard", "Kali Linux", "Windows 11", "Ollama", "Git"], TEXT, "rgba(122,255,199,0.30)")}
+  {pills(24, 84, ["Proxmox", "OPNsense", "WireGuard", "Kali Linux", "Windows 11", "Ollama", "Git"], TEXT, "rgba(140,200,245,0.35)")}
   {text(24, 136, "CURRENTLY LEARNING", 11, ACCENT, 700, MONO, spacing=1.5)}
-  {pills(24, 146, ["Red Hat Enterprise Linux", "Ubuntu", "Cisco IOS", "Python", "PowerShell"], TEXT, "rgba(122,167,255,0.35)")}
+  {pills(24, 146, ["Red Hat Enterprise Linux", "Ubuntu", "Cisco IOS", "Python", "PowerShell"], TEXT, "rgba(255,255,255,0.18)")}
 """
 save("toolbox.svg", card(W, 184, body, "T"))
 print("written:", sorted(p.name for p in OUT.iterdir()))
@@ -206,7 +206,7 @@ about = [
     "associate roles.",
 ]
 body = f"""
-  <rect x="24" y="24" width="8" height="8" rx="2" fill="{ACCENT2}"/>
+  <rect x="24" y="24" width="8" height="8" rx="2" fill="{ACCENT}"/>
   {text(40, 33, "ABOUT ME", 11, ACCENT2, 700, MONO, spacing=1.5)}"""
 y = 64
 for para in about:
