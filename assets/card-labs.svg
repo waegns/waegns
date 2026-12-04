@@ -1,42 +1,42 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="512" height="192" viewBox="0 0 512 192">
   <defs>
     <radialGradient id="glowAlabs" cx="15%" cy="0%" r="75%">
-      <stop offset="0" stop-color="#7aa7ff" stop-opacity="0.22"/>
-      <stop offset="1" stop-color="#7aa7ff" stop-opacity="0"/>
+      <stop offset="0" stop-color="#8cc8f5" stop-opacity="0.10"/>
+      <stop offset="1" stop-color="#8cc8f5" stop-opacity="0"/>
     </radialGradient>
     <radialGradient id="glowBlabs" cx="85%" cy="10%" r="60%">
-      <stop offset="0" stop-color="#7affc7" stop-opacity="0.12"/>
-      <stop offset="1" stop-color="#7affc7" stop-opacity="0"/>
+      <stop offset="0" stop-color="#c3ccd6" stop-opacity="0.04"/>
+      <stop offset="1" stop-color="#c3ccd6" stop-opacity="0"/>
     </radialGradient>
     <linearGradient id="badgelabs" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#7aa7ff" stop-opacity="0.95"/>
-      <stop offset="1" stop-color="#7affc7" stop-opacity="0.75"/>
+      <stop offset="0" stop-color="#8cc8f5" stop-opacity="0.95"/>
+      <stop offset="1" stop-color="#5b6470" stop-opacity="0.9"/>
     </linearGradient>
     <linearGradient id="speedlabs" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#7aa7ff" stop-opacity="0"/>
-      <stop offset="1" stop-color="#7affc7" stop-opacity="0.55"/>
+      <stop offset="0" stop-color="#8cc8f5" stop-opacity="0"/>
+      <stop offset="1" stop-color="#8cc8f5" stop-opacity="0.45"/>
     </linearGradient>
   </defs>
-  <rect x="1" y="1" width="510" height="190" rx="18" fill="#0b1220"/>
-  <rect x="1" y="1" width="510" height="190" rx="18" fill="#101a30" fill-opacity="0.75"/>
+  <rect x="1" y="1" width="510" height="190" rx="18" fill="#0b0c0e"/>
+  <rect x="1" y="1" width="510" height="190" rx="18" fill="#1a1d22" fill-opacity="0.75"/>
   <rect x="1" y="1" width="510" height="190" rx="18" fill="url(#glowAlabs)"/>
   <rect x="1" y="1" width="510" height="190" rx="18" fill="url(#glowBlabs)"/>
   
-  <rect x="1" y="1" width="510" height="190" rx="18" fill="none" stroke="rgba(255,255,255,0.12)"/>
+  <rect x="1" y="1" width="510" height="190" rx="18" fill="none" stroke="rgba(255,255,255,0.10)"/>
 
-  <rect x="24" y="24" width="8" height="8" rx="2" fill="#7affc7"/>
-  <text x="40" y="33" font-family="Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="11" font-weight="700" fill="#7affc7" text-anchor="start" letter-spacing="1.2">03 · DETECTION</text>
-  <text x="488" y="33" font-family="Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="11" font-weight="700" fill="#7aa7ff" text-anchor="end" letter-spacing="1">VIEW →</text>
-  <text x="24" y="68" font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="21" font-weight="700" fill="#e8eefc" text-anchor="start" letter-spacing="0">Waegns-labs</text>
-  <text x="24" y="96" font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#a9b7d6" text-anchor="start" letter-spacing="0">Windows event log threat detection, security controls, and</text>
-<text x="24" y="116" font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#a9b7d6" text-anchor="start" letter-spacing="0">offensive security labs with commands and evidence.</text>
-  <rect x="24" y="150" width="78" height="24" rx="12" fill="#0b1220" fill-opacity="0.45" stroke="rgba(255,255,255,0.12)"/>
-<text x="33" y="166" font-family="Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="11" font-weight="400" fill="#a9b7d6" text-anchor="start" letter-spacing="0">Event IDs</text>
-<rect x="108.30000000000001" y="150" width="78" height="24" rx="12" fill="#0b1220" fill-opacity="0.45" stroke="rgba(255,255,255,0.12)"/>
-<text x="117.30000000000001" y="166" font-family="Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="11" font-weight="400" fill="#a9b7d6" text-anchor="start" letter-spacing="0">Detection</text>
-<rect x="192.60000000000002" y="150" width="45" height="24" rx="12" fill="#0b1220" fill-opacity="0.45" stroke="rgba(255,255,255,0.12)"/>
-<text x="201.60000000000002" y="166" font-family="Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="11" font-weight="400" fill="#a9b7d6" text-anchor="start" letter-spacing="0">Kali</text>
-<rect x="243.40000000000003" y="150" width="85" height="24" rx="12" fill="#0b1220" fill-opacity="0.45" stroke="rgba(255,255,255,0.12)"/>
-<text x="252.40000000000003" y="166" font-family="Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="11" font-weight="400" fill="#a9b7d6" text-anchor="start" letter-spacing="0">Metasploit</text>
+  <rect x="24" y="24" width="8" height="8" rx="2" fill="#8cc8f5"/>
+  <text x="40" y="33" font-family="Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="11" font-weight="700" fill="#c3ccd6" text-anchor="start" letter-spacing="1.2">03 · DETECTION</text>
+  <text x="488" y="33" font-family="Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="11" font-weight="700" fill="#8cc8f5" text-anchor="end" letter-spacing="1">VIEW →</text>
+  <text x="24" y="68" font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="21" font-weight="700" fill="#eceff3" text-anchor="start" letter-spacing="0">Waegns-labs</text>
+  <text x="24" y="96" font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#9ba3ae" text-anchor="start" letter-spacing="0">Windows event log threat detection, security controls, and</text>
+<text x="24" y="116" font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#9ba3ae" text-anchor="start" letter-spacing="0">offensive security labs with commands and evidence.</text>
+  <rect x="24" y="150" width="78" height="24" rx="12" fill="#0b0c0e" fill-opacity="0.45" stroke="rgba(255,255,255,0.10)"/>
+<text x="33" y="166" font-family="Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="11" font-weight="400" fill="#9ba3ae" text-anchor="start" letter-spacing="0">Event IDs</text>
+<rect x="108.30000000000001" y="150" width="78" height="24" rx="12" fill="#0b0c0e" fill-opacity="0.45" stroke="rgba(255,255,255,0.10)"/>
+<text x="117.30000000000001" y="166" font-family="Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="11" font-weight="400" fill="#9ba3ae" text-anchor="start" letter-spacing="0">Detection</text>
+<rect x="192.60000000000002" y="150" width="45" height="24" rx="12" fill="#0b0c0e" fill-opacity="0.45" stroke="rgba(255,255,255,0.10)"/>
+<text x="201.60000000000002" y="166" font-family="Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="11" font-weight="400" fill="#9ba3ae" text-anchor="start" letter-spacing="0">Kali</text>
+<rect x="243.40000000000003" y="150" width="85" height="24" rx="12" fill="#0b0c0e" fill-opacity="0.45" stroke="rgba(255,255,255,0.10)"/>
+<text x="252.40000000000003" y="166" font-family="Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="11" font-weight="400" fill="#9ba3ae" text-anchor="start" letter-spacing="0">Metasploit</text>
 
 </svg>

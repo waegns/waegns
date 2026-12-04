@@ -1,43 +1,43 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1040" height="160" viewBox="0 0 1040 160">
   <defs>
     <radialGradient id="glowAQ" cx="15%" cy="0%" r="75%">
-      <stop offset="0" stop-color="#7aa7ff" stop-opacity="0.22"/>
-      <stop offset="1" stop-color="#7aa7ff" stop-opacity="0"/>
+      <stop offset="0" stop-color="#8cc8f5" stop-opacity="0.10"/>
+      <stop offset="1" stop-color="#8cc8f5" stop-opacity="0"/>
     </radialGradient>
     <radialGradient id="glowBQ" cx="85%" cy="10%" r="60%">
-      <stop offset="0" stop-color="#7affc7" stop-opacity="0.12"/>
-      <stop offset="1" stop-color="#7affc7" stop-opacity="0"/>
+      <stop offset="0" stop-color="#c3ccd6" stop-opacity="0.04"/>
+      <stop offset="1" stop-color="#c3ccd6" stop-opacity="0"/>
     </radialGradient>
     <linearGradient id="badgeQ" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#7aa7ff" stop-opacity="0.95"/>
-      <stop offset="1" stop-color="#7affc7" stop-opacity="0.75"/>
+      <stop offset="0" stop-color="#8cc8f5" stop-opacity="0.95"/>
+      <stop offset="1" stop-color="#5b6470" stop-opacity="0.9"/>
     </linearGradient>
     <linearGradient id="speedQ" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#7aa7ff" stop-opacity="0"/>
-      <stop offset="1" stop-color="#7affc7" stop-opacity="0.55"/>
+      <stop offset="0" stop-color="#8cc8f5" stop-opacity="0"/>
+      <stop offset="1" stop-color="#8cc8f5" stop-opacity="0.45"/>
     </linearGradient>
   </defs>
-  <rect x="1" y="1" width="1038" height="158" rx="18" fill="#0b1220"/>
-  <rect x="1" y="1" width="1038" height="158" rx="18" fill="#101a30" fill-opacity="0.75"/>
+  <rect x="1" y="1" width="1038" height="158" rx="18" fill="#0b0c0e"/>
+  <rect x="1" y="1" width="1038" height="158" rx="18" fill="#1a1d22" fill-opacity="0.75"/>
   <rect x="1" y="1" width="1038" height="158" rx="18" fill="url(#glowAQ)"/>
   <rect x="1" y="1" width="1038" height="158" rx="18" fill="url(#glowBQ)"/>
   
-  <rect x="1" y="1" width="1038" height="158" rx="18" fill="none" stroke="rgba(255,255,255,0.12)"/>
-<text x="24" y="40" font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#e8eefc" text-anchor="start" letter-spacing="0">Quick Facts</text>
-<rect x="24" y="58" width="239" height="82" rx="14" fill="#0b1220" fill-opacity="0.45" stroke="rgba(255,255,255,0.12)"/>
-<text x="38.0" y="84" font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#e8eefc" text-anchor="start" letter-spacing="0">Target Roles</text>
-<text x="38.0" y="106" font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#a9b7d6" text-anchor="start" letter-spacing="0">Data center tech, NOC and SOC</text>
-<text x="38.0" y="124" font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#a9b7d6" text-anchor="start" letter-spacing="0">associate</text>
-<rect x="275" y="58" width="239" height="82" rx="14" fill="#0b1220" fill-opacity="0.45" stroke="rgba(255,255,255,0.12)"/>
-<text x="289.0" y="84" font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#e8eefc" text-anchor="start" letter-spacing="0">Certifications</text>
-<text x="289.0" y="106" font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#a9b7d6" text-anchor="start" letter-spacing="0">CompTIA CySA+, Security+,</text>
-<text x="289.0" y="124" font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#a9b7d6" text-anchor="start" letter-spacing="0">Network+, A+</text>
-<rect x="526" y="58" width="239" height="82" rx="14" fill="#0b1220" fill-opacity="0.45" stroke="rgba(255,255,255,0.12)"/>
-<text x="540.0" y="84" font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#e8eefc" text-anchor="start" letter-spacing="0">Core Stack</text>
-<text x="540.0" y="106" font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#a9b7d6" text-anchor="start" letter-spacing="0">Proxmox, OPNsense, RHEL,</text>
-<text x="540.0" y="124" font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#a9b7d6" text-anchor="start" letter-spacing="0">Windows 11, Python</text>
-<rect x="777" y="58" width="239" height="82" rx="14" fill="#0b1220" fill-opacity="0.45" stroke="rgba(255,255,255,0.12)"/>
-<text x="791.0" y="84" font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#e8eefc" text-anchor="start" letter-spacing="0">Focus</text>
-<text x="791.0" y="106" font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#a9b7d6" text-anchor="start" letter-spacing="0">Security-minded ops,</text>
-<text x="791.0" y="124" font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#a9b7d6" text-anchor="start" letter-spacing="0">documented end to end</text>
+  <rect x="1" y="1" width="1038" height="158" rx="18" fill="none" stroke="rgba(255,255,255,0.10)"/>
+<text x="24" y="40" font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#eceff3" text-anchor="start" letter-spacing="0">Quick Facts</text>
+<rect x="24" y="58" width="239" height="82" rx="14" fill="#0b0c0e" fill-opacity="0.45" stroke="rgba(255,255,255,0.10)"/>
+<text x="38.0" y="84" font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#eceff3" text-anchor="start" letter-spacing="0">Target Roles</text>
+<text x="38.0" y="106" font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#9ba3ae" text-anchor="start" letter-spacing="0">Data center tech, NOC and SOC</text>
+<text x="38.0" y="124" font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#9ba3ae" text-anchor="start" letter-spacing="0">associate</text>
+<rect x="275" y="58" width="239" height="82" rx="14" fill="#0b0c0e" fill-opacity="0.45" stroke="rgba(255,255,255,0.10)"/>
+<text x="289.0" y="84" font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#eceff3" text-anchor="start" letter-spacing="0">Certifications</text>
+<text x="289.0" y="106" font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#9ba3ae" text-anchor="start" letter-spacing="0">CompTIA CySA+, Security+,</text>
+<text x="289.0" y="124" font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#9ba3ae" text-anchor="start" letter-spacing="0">Network+, A+</text>
+<rect x="526" y="58" width="239" height="82" rx="14" fill="#0b0c0e" fill-opacity="0.45" stroke="rgba(255,255,255,0.10)"/>
+<text x="540.0" y="84" font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#eceff3" text-anchor="start" letter-spacing="0">Core Stack</text>
+<text x="540.0" y="106" font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#9ba3ae" text-anchor="start" letter-spacing="0">Proxmox, OPNsense, RHEL,</text>
+<text x="540.0" y="124" font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#9ba3ae" text-anchor="start" letter-spacing="0">Windows 11, Python</text>
+<rect x="777" y="58" width="239" height="82" rx="14" fill="#0b0c0e" fill-opacity="0.45" stroke="rgba(255,255,255,0.10)"/>
+<text x="791.0" y="84" font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#eceff3" text-anchor="start" letter-spacing="0">Focus</text>
+<text x="791.0" y="106" font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#9ba3ae" text-anchor="start" letter-spacing="0">Security-minded ops,</text>
+<text x="791.0" y="124" font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#9ba3ae" text-anchor="start" letter-spacing="0">documented end to end</text>
 </svg>
