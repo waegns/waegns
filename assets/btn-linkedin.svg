@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="104" height="40" viewBox="0 0 104 40">
+  <defs><linearGradient id="btnG" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#1b2d55"/><stop offset="1" stop-color="#12303a"/>
+  </linearGradient></defs>
+  <rect x="1" y="1" width="102" height="38" rx="12" fill="url(#btnG)" stroke="rgba(122,167,255,0.55)"/>
+  <text x="52.0" y="25" font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#e8eefc" text-anchor="middle" letter-spacing="0">LinkedIn</text>
+</svg>

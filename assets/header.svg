@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="256" viewBox="0 0 1040 256">
+  <defs>
+    <radialGradient id="glowAH" cx="15%" cy="0%" r="75%">
+      <stop offset="0" stop-color="#7aa7ff" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#7aa7ff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowBH" cx="85%" cy="10%" r="60%">
+      <stop offset="0" stop-color="#7affc7" stop-opacity="0.12"/>
+      <stop offset="1" stop-color="#7affc7" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="badgeH" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7aa7ff" stop-opacity="0.95"/>
+      <stop offset="1" stop-color="#7affc7" stop-opacity="0.75"/>
+    </linearGradient>
+    <linearGradient id="speedH" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#7aa7ff" stop-opacity="0"/>
+      <stop offset="1" stop-color="#7affc7" stop-opacity="0.55"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="1038" height="254" rx="18" fill="#0b1220"/>
+  <rect x="1" y="1" width="1038" height="254" rx="18" fill="#101a30" fill-opacity="0.75"/>
+  <rect x="1" y="1" width="1038" height="254" rx="18" fill="url(#glowAH)"/>
+  <rect x="1" y="1" width="1038" height="254" rx="18" fill="url(#glowBH)"/>
+  <line x1="756" y1="52" x2="1016" y2="34" stroke="url(#speedH)" stroke-width="2" stroke-linecap="round" opacity="0.5"/>
+<line x1="836" y1="76" x2="1016" y2="58" stroke="url(#speedH)" stroke-width="1.5" stroke-linecap="round" opacity="0.35"/>
+<line x1="696" y1="104" x2="1016" y2="86" stroke="url(#speedH)" stroke-width="2" stroke-linecap="round" opacity="0.45"/>
+<line x1="876" y1="136" x2="1016" y2="118" stroke="url(#speedH)" stroke-width="1.5" stroke-linecap="round" opacity="0.3"/>
+<line x1="776" y1="168" x2="1016" y2="150" stroke="url(#speedH)" stroke-width="2" stroke-linecap="round" opacity="0.4"/>
+<line x1="896" y1="200" x2="1016" y2="182" stroke="url(#speedH)" stroke-width="1.5" stroke-linecap="round" opacity="0.25"/>
+
+  <rect x="1" y="1" width="1038" height="254" rx="18" fill="none" stroke="rgba(255,255,255,0.12)"/>
+
+  <rect x="32" y="30" width="30" height="30" rx="9" fill="url(#badgeH)"/>
+  <text x="74" y="51" font-family="Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="12" font-weight="600" fill="#a9b7d6" text-anchor="start" letter-spacing="1">WAEGNS  //  IT · INFRASTRUCTURE · SECURITY</text>
+  <text x="32" y="114" font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="40" font-weight="700" fill="#e8eefc">Hi, I'm <tspan fill="#7aa7ff">Wayne Caudill</tspan>.</text>
+  <text x="32" y="150" font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="18" font-weight="400" fill="#a9b7d6" text-anchor="start" letter-spacing="0">IT Infrastructure · Data Center Operations · Network &amp; Security Support</text>
+  <text x="32" y="178" font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="400" fill="#a9b7d6" text-anchor="start" letter-spacing="0">U.S. Army combat veteran · 10+ years state and federal procurement · Dallas–Fort Worth, TX</text>
+  <text x="32" y="224" font-family="Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="11" font-weight="700" fill="#7affc7" text-anchor="start" letter-spacing="1.5">COMPTIA</text>
+  <rect x="96" y="208" width="52" height="24" rx="12" fill="#0b1220" fill-opacity="0.45" stroke="rgba(122,255,199,0.35)"/>
+<text x="105" y="224" font-family="Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="11" font-weight="400" fill="#e8eefc" text-anchor="start" letter-spacing="0">CySA+</text>
+<rect x="153.5" y="208" width="78" height="24" rx="12" fill="#0b1220" fill-opacity="0.45" stroke="rgba(122,255,199,0.35)"/>
+<text x="162.5" y="224" font-family="Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="11" font-weight="400" fill="#e8eefc" text-anchor="start" letter-spacing="0">Security+</text>
+<rect x="237.8" y="208" width="72" height="24" rx="12" fill="#0b1220" fill-opacity="0.45" stroke="rgba(122,255,199,0.35)"/>
+<text x="246.8" y="224" font-family="Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="11" font-weight="400" fill="#e8eefc" text-anchor="start" letter-spacing="0">Network+</text>
+<rect x="315.4" y="208" width="31" height="24" rx="12" fill="#0b1220" fill-opacity="0.45" stroke="rgba(122,255,199,0.35)"/>
+<text x="324.4" y="224" font-family="Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="11" font-weight="400" fill="#e8eefc" text-anchor="start" letter-spacing="0">A+</text>
+
+</svg>
